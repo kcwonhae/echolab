@@ -1,0 +1,35 @@
+{
+  "name": "ultrasonic-signal-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-only analysis dashboard for ultrasonic pulse-echo CSV data (oscilloscope exports). No server, no telemetry.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist 4173",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "verify:zip": "node --import tsx scripts/verify-zip.ts",
+    "check:network": "node scripts/e2e-network-check.mjs"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "jszip": "^3.10.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.0",
+    "tailwindcss": "^4.3.0",
+    "tsx": "^4.20.0",
+    "typescript": "^6.0.0"
+  }
+}

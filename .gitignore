@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vercel/
+*.log
+.DS_Store
+
+# ---- Research data must never be committed to this public repository ----
+# Experimental archives and oscilloscope exports
+*.zip
+*.csv
+*.CSV
+*.txt
+!tests/**/*.txt
+# Local working folders for real data and verification output
+data/
+data_in/
+private/
+verification-output/
+*.xlsx
